@@ -1,0 +1,57 @@
+============================================================
+NUMEROS OFICIAIS DO ARTIGO — paper_numbers_final.txt
+Gerado em: 2026-06-11 19:17
+============================================================
+
+=== Tabela Principal (N=200, seed=1234, 3-hop, F_base=0.80) ===
+  Werner 3-hop       A      EPR=268.2+/-595.3  suc=100%  gap_vs_C=0.42x
+  Werner 3-hop       D      EPR=64.5+/-2.4  suc=100%  gap_vs_C=1.76x
+  BitFlip 3-hop      A      EPR=26.8+/-178.2  suc=100%  gap_vs_C=4.26x
+  BitFlip 3-hop      D      EPR=7.4+/-1.4  suc=100%  gap_vs_C=15.42x
+
+=== Exp 3 — Canal Dinamico (N=300, 3-hop, BF->Werner->BF) ===
+  A: EPR=122.3+/-417.6  suc=100.0%
+  C: EPR=112.5+/-94.5  suc=97.7%
+  D: EPR=10.5+/-11.1  suc=100.0%
+
+=== Exp 4 — Gap WC/D (N=50/celula) ===
+  Werner: gap_max=64.9  gap_media=6.69  D_std_media=9.8
+  BitFlip: gap_max=12608.7  gap_media=1205.58  D_std_media=1.3
+  Misto: gap_max=65.2  gap_media=6.90  D_std_media=10.7
+  Heterog.: gap_max=65.6  gap_media=7.26  D_std_media=11.8
+
+=== Exp 8 — 7 Estrategias (N=100, 3-hop, F_base=0.80) ===
+  Canal: Werner  (Oracle EPR=10.7)
+    A        EPR=299.4+/-640.1  suc=96%  gap_oracle=28.11x
+    A2       EPR=1849.0+/-6.7  suc=0%  gap_oracle=173.62x
+    B        EPR=9136.0+/-1375.8  suc=0%  gap_oracle=857.84x
+    C        EPR=96.6+/-84.1  suc=100%  gap_oracle=9.07x
+    C2       EPR=10.9+/-1.8  suc=100%  gap_oracle=1.02x
+    D        EPR=64.7+/-2.7  suc=100%  gap_oracle=6.07x
+    ORACLE   EPR=10.7+/-1.6  suc=100%  gap_oracle=---
+  Canal: BitFlip  (Oracle EPR=7.5)
+    A        EPR=27.0+/-178.5  suc=100%  gap_oracle=3.62x
+    A2       EPR=1009.6+/-928.5  suc=46%  gap_oracle=135.51x
+    B        EPR=5949.5+/-5492.5  suc=45%  gap_oracle=798.59x
+    C        EPR=106.8+/-86.2  suc=98%  gap_oracle=14.34x
+    C2       EPR=7.3+/-1.3  suc=100%  gap_oracle=0.98x
+    D        EPR=7.3+/-1.3  suc=100%  gap_oracle=0.98x
+    ORACLE   EPR=7.5+/-1.4  suc=100%  gap_oracle=---
+  Canal: Misto  (Oracle EPR=9.6)
+    A        EPR=247.8+/-588.3  suc=99%  gap_oracle=25.92x
+    A2       EPR=1634.2+/-600.3  suc=12%  gap_oracle=170.95x
+    B        EPR=9235.9+/-1216.6  suc=0%  gap_oracle=966.10x
+    C        EPR=115.6+/-91.4  suc=97%  gap_oracle=12.09x
+    C2       EPR=9.8+/-1.5  suc=100%  gap_oracle=1.03x
+    D        EPR=47.8+/-2.8  suc=100%  gap_oracle=5.00x
+    ORACLE   EPR=9.6+/-1.4  suc=100%  gap_oracle=---
+  Canal: Heterog.  (Oracle EPR=8.3)
+    A        EPR=199.4+/-538.3  suc=100%  gap_oracle=24.02x
+    A2       EPR=1452.1+/-766.8  suc=22%  gap_oracle=174.95x
+    B        EPR=8928.5+/-1292.2  suc=0%  gap_oracle=1075.73x
+    C        EPR=109.2+/-95.8  suc=95%  gap_oracle=13.16x
+    C2       EPR=8.5+/-1.4  suc=100%  gap_oracle=1.02x
+    D        EPR=31.1+/-2.0  suc=100%  gap_oracle=3.75x
+    ORACLE   EPR=8.3+/-1.3  suc=100%  gap_oracle=---
+
+============================================================

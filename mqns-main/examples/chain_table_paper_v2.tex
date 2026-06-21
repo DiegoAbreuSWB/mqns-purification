@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\caption{Compara\c{c}\~{a}o das estrat\'{e}gias de purifica\c{c}\~{a}o em cadeia 3-hop ($F_{base}=0.80$, $F_{alvo}=0.85$, $N=200$)}
+\label{tab:chain_comparison_v2}
+\begin{tabular}{llcccc}
+\toprule
+Cen\'{a}rio & Estrat\'{e}gia & EPR m\'{e}dio & EPR std & Taxa sucesso & Gap vs C \\
+\midrule
+Werner 3-hop & A & 268.2 & 595.3 & 100% & 0.42 \\
+Werner 3-hop & D & 16.8 & 17.1 & 100% & 6.78 \\
+BitFlip 3-hop & A & 44.8 & 251.0 & 100% & 2.51 \\
+BitFlip 3-hop & D & 7.5 & 1.4 & 100% & 15.05 \\
+Din\^{a}mico D (Werner) & D & 16.8 & 17.1 & 100% & -- \\
+\bottomrule
+\multicolumn{6}{l}{\footnotesize Gap vs C $= EPR_C / EPR_{estrat\'{e}gia}$ (maior = mais eficiente que C)}
+\end{tabular}
+\end{table}
